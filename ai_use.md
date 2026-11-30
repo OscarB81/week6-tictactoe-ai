@@ -2,7 +2,7 @@
 
 ## 1. What I Asked AI to Help With
 
-I used ChatGPT to help me understand and implement the Q-learning algorithm, including the Q-table, exploration versus exploitation, and the Q-learning update formula. I also was struggling with debugging Python indentation errors so I received help on that behalf.
+I used ChatGPT to help me understand and implement the Q-learning algorithm, including the Q-table, exploration versus exploitation, and the Q-learning update formula. I also struggled with debugging Python indentation errors, so I used ChatGPT to help identify and correct them.
 
 AI helped me organize my project and explain concepts I encountered throughout the assignment. I reviewed the suggestions, implemented the code in VS Code, and ran the experiments myself.
 

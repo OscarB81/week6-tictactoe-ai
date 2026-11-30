@@ -1,3 +1,24 @@
+# Tic-Tac-Toe AI — Q-Learning Project
+
+**Name:** Oscar l. Bustos IV
+
+## Part 1 — Game Engine
+
+**1. Why does `play()` build a new string instead of changing the old one?**
+
+Python strings are immutable, meaning they cannot be modified after they are created. Creating a new string also preserves previous board states because the Q-table uses board strings as dictionary keys.
+
+**2. What do the different return values from `winner()` mean?**
+
+- `'X'`: Player X wins.
+- `'O'`: Player O wins.
+- `'draw'`: The board is full and neither player has won.
+- `None`: The game is still in progress.
+
+**3. How many squares does `moves()` return on an empty board, and after four turns?**
+
+An empty board has nine available squares. After four turns, five squares remain available because each turn fills one square.
+
 ## Part 3.1 — Baseline Before Training
 
 Before training, my AI played 1,000 games against a random opponent.
@@ -60,3 +81,5 @@ My AI achieved a 99.50% win rate against a random opponent and also won all five
 However, the AI did not learn all 5,478 legal positions. It only encountered 1,989 unique positions during training. This means its knowledge is limited to the situations it experienced rather than every possible game configuration.
 
 This connects to overfitting and poor generalization in machine learning. A model can perform extremely well on the data it was trained on but struggle when introduced to unfamiliar situations. For example, an image classifier might correctly identify shirts and coats in its training images but fail when presented with different images or environments. The common failure is learning patterns that do not generalize reliably to new situations.
+
+However, playing only five games against a human is a limited test and does not prove that the AI can handle every possible strategy. Since it only encountered 1,989 of the 5,478 legal positions during training, it may still struggle with unfamiliar board configurations.
